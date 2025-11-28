@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_criar_conta"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/cor_fundo_clara"
+    tools:context=".CadastroActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🔹 Botão voltar -->
+        <ImageButton
+            android:id="@+id/btn_voltar_login"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/voltar"
+            android:src="@drawable/icon_voltar"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:padding="8dp" />
+
+
+        <!-- 🔹 Container principal -->
+        <LinearLayout
+            android:id="@+id/container_cadastro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="40dp"
+            android:paddingTop="80dp"
+            android:paddingBottom="40dp"
+            android:gravity="center_horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- 🔹 Título -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cadastre-se!"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="@color/blue"
+                android:layout_marginBottom="15dp" />
+
+            <!-- 🔹 Mensagem de erro/sucesso -->
+            <TextView
+                android:id="@+id/text_mensagem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="10dp"
+                android:textColor="@android:color/holo_red_dark"
+                android:visibility="gone"
+                android:text="Mensagem de erro ou sucesso aqui"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="14sp" />
+
+            <!-- 🔹 Nome completo -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nome completo"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="#333333" />
+
+            <EditText
+                android:id="@+id/input_nome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Seu nome"
+                android:inputType="textPersonName"
+                android:background="@drawable/input_background"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="16dp"
+                android:minHeight="48dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@android:color/black"
+                android:textColorHint="#666666" />
+
+            <!-- 🔹 E-mail -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="E-mail"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="#333333" />
+
+            <EditText
+                android:id="@+id/input_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="seu.email@exemplo.com"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/input_background"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="16dp"
+                android:minHeight="48dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@android:color/black"
+                android:textColorHint="#666666" />
+
+            <!-- 🔹 Senha -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Senha"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="#333333" />
+
+            <EditText
+                android:id="@+id/input_senha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="********"
+                android:inputType="textPassword"
+                android:background="@drawable/input_background"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="32dp"
+                android:minHeight="48dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@android:color/black"
+                android:textColorHint="#666666" />
+
+            <!-- 🔹 Botão Cadastrar -->
+            <Button
+                android:id="@+id/btn_cadastrar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cadastrar"
+                android:backgroundTint="@color/cor_botao_azul"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:minHeight="50dp"
+                app:cornerRadius="10dp"
+                android:layout_marginBottom="30dp" />
+
+            <!-- 🔹 Texto social -->
+            <TextView
+                android:id="@+id/social_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Continuar com Google ou Apple"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="#333333"
+                android:layout_marginBottom="20dp" />
+
+            <!-- 🔹 Ícones sociais -->
+            <LinearLayout
+                android:id="@+id/social_login_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/social_apple"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:src="@drawable/apple_logo"
+                    android:layout_marginEnd="16dp"
+                    android:contentDescription="Login com Apple" />
+
+                <ImageView
+                    android:id="@+id/social_google"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:src="@drawable/google_logo"
+                    android:contentDescription="Login com Google" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

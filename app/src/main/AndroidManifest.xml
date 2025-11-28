@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".LembrisApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lembris"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".EditarFlashcardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateConjuntoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CadastroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EsqueciSenhaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UltimasAnotacoesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EstudarFlashcardsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CriarFlashcardsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FavoritosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConjuntoCardsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CriarAnotacaoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FocoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Lembris</string>
+    <string name="titulo_boas_vindas">Organize seus estudos!</string>
+    <string name="descricao_boas_vindas">Reúna anotações, foco e\n flashcards em um só lugar.</string>
+    <string name="texto_botao_comecar">Comece já!</string>
+    <string name="descricao_ilustracao_boas_vindas">Ilustração de uma pessoa estudando com cadernos e relógio.</string>
+    <string name="descricao_logo_lembris">Logo da Lembris, representando um cérebro.</string>
+    <string name="voltar">Voltar</string>
+
+
+    <string name="titulo_seja_bem_vindo">Seja bem vindo!</string>
+    <string name="subtitulo_efetue_login">Efetue seu login</string>
+    <string name="hint_email_usuario">E-mail ou usuário</string>
+    <string name="hint_senha">Senha</string>
+    <string name="link_esqueceu_senha">Esqueceu a senha?</string>
+    <string name="texto_botao_acessar">Acessar</string>
+    <string name="texto_botao_criar_conta">Criar conta</string>
+
+
+    <string name="titulo_criar_conta">Criar conta</string>
+    <string name="nome_empresa">Pronto para fazer parte da Lembris?</string>
+    <string name="label_nome_completo">Nome completo</string>
+    <string name="hint_nome_completo">Digite seu nome completo</string>
+    <string name="label_email_usuario">E-mail ou usuário</string>
+    <string name="hint_email_criarusuario">Seu melhor e-mail</string>
+    <string name="label_senha">Senha</string>
+    <string name="hint_criarsenha">Sua senha secreta</string>
+    <string name="texto_botao_criarconta">Criar conta</string>
+
+    <string name="descricao_icone_home">Ícone de navegação</string>
+    <string name="descricao_logo">Logo do Lembris</string>
+    <string name="descricao_foto_perfil">Foto de perfil do usuário</string>
+    <string name="saudacao_usuario">Olá, usuário!</string>
+    <string name="btn_iniciar_foco">Iniciar sessão foco</string>
+    <string name="btn_criar_anotacoes">Criar anotações</string>
+    <string name="btn_ultimas_anotacoes">Últimas anotações</string>
+    <string name="btn_revisar_flashcards">Revisar flashcards</string>
+
+
+    <string name="cor_texto_secundario">#555555</string>
+</resources>

@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Lembris" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <style name="Theme.Lembris" parent="Base.Theme.Lembris" />
+
+
+    <style name="BottomNavActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:width">@dimen/bottom_nav_indicator_width</item>
+        <item name="android:height">@dimen/bottom_nav_indicator_height</item>
+        <item name="android:color">#E6E6FA</item> <item name="marginHorizontal">@dimen/bottom_nav_indicator_margin_horizontal</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.App.RoundedCorners</item>
+    </style>
+
+    <style name="ShapeAppearance.App.RoundedCorners" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+</resources>
+

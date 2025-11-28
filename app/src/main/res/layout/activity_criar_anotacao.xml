@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_criar_anotacao"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CriarAnotacaoActivity">
+
+    <!-- Botão de Voltar (ícone Home) -->
+    <ImageButton
+        android:id="@+id/icon_home"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Voltar para a Home"
+        android:src="@drawable/icon_voltar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Logo Lembris -->
+    <ImageView
+        android:id="@+id/logo_lembris"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/logo_lembris"
+        android:contentDescription="Logo Lembris"
+        app:layout_constraintTop_toBottomOf="@id/icon_home"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Card principal (container branco com sombra leve) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_anotacao"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="20dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        app:layout_constraintTop_toBottomOf="@id/logo_lembris"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Ícone e título -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="16dp">
+
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:src="@drawable/icon_anotacao"
+                        android:contentDescription="Ícone livro"
+                        app:tint="@color/blue"
+                        android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Anota Aí!"
+                        android:textColor="@color/blue"
+                        android:textSize="22sp"
+                        android:fontFamily="@font/poppins_semibold"/>
+                </LinearLayout>
+
+                <!-- Campo Título -->
+                <EditText
+                    android:id="@+id/edit_titulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Título da anotação"
+                    android:background="@drawable/border_blue"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="16dp"
+                    android:singleLine="true"/>
+
+                <!-- Campo Texto -->
+                <EditText
+                    android:id="@+id/edit_conteudo"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:hint="Escreva sua anotação aqui..."
+                    android:background="@drawable/border_blue"
+                    android:gravity="top"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Botão Salvar -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_salvar_anotacao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Salvar Anotação"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="24dp"
+                    app:iconPadding="8dp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="@color/blue"
+                    android:layout_gravity="center_horizontal"/>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

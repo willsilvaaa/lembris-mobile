@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtTituloFavoritos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Favoritos"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <!-- Botão Criar Flashcards -->
+    <Button
+        android:id="@+id/btn_criar_flashcards"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Criar Flashcards"
+        android:textAllCaps="false"/>
+
+    <!-- Lista de Favoritos -->
+    <TextView
+        android:id="@+id/text_resumo_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resumo 1"
+        android:textSize="18sp"
+        android:paddingTop="16dp"/>
+
+    <TextView
+        android:id="@+id/text_resumo_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resumo 2"
+        android:textSize="18sp"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/text_resumo_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resumo 3"
+        android:textSize="18sp"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/text_resumo_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resumo 4"
+        android:textSize="18sp"
+        android:paddingTop="8dp"/>
+
+</LinearLayout>

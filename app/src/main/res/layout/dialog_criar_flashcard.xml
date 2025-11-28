@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pergunta:"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="#1f2937"
+        android:textSize="14sp"/>
+
+    <EditText
+        android:id="@+id/dialog_edit_pergunta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="A frente do card"
+        android:textColor="#1f2937"
+        android:fontFamily="@font/poppins_regular"
+        android:inputType="textCapSentences|textMultiLine"
+        android:maxLines="3"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resposta:"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="#1f2937"
+        android:textSize="14sp"/>
+
+    <EditText
+        android:id="@+id/dialog_edit_resposta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="O verso do card"
+        android:textColor="#1f2937"
+        android:fontFamily="@font/poppins_regular"
+        android:inputType="textCapSentences|textMultiLine"
+        android:maxLines="3"
+        android:padding="8dp"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>

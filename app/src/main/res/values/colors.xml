@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="blue_dark">#003366</color>
+
+    <color name="amarelo_favorito">#FFC107</color>
+    <color name="blue_primary">#1870D7</color>
+    <!-- Cores Principais do Layout -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="cor_fundo_clara">#FFFFFFFF</color>
+
+    <color name="cor_texto_principal">#FF1A1A1A</color>
+    <color name="cor_botao_azul">#3A86FF</color>
+
+    <color name="cor_texto_secundario">#555555</color>
+    <color name="cor_seja_bemvindo">#093495</color>
+    <color name="cor_texto_efetuelogin">#5F5B5B</color>
+    <color name="cor_texto_esqueceuasenha">#5F5B5B</color>
+    <color name="blue">#3A86FF</color>
+
+    <color name="cor_texto_criarconta">#2D3748</color>
+    <color name="cor_frase_criarconta">#5F5B5B</color>
+    <color name="cor_nome_completo">#5F5B5B</color>
+    <color name="cor_melhoremail">#5F5B5B</color>
+    <color name="cor_senhasecreta">#5F5B5B</color>
+
+</resources>

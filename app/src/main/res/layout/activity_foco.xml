@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradiente_topo"
+    tools:context=".FocoActivity">
+
+    <ScrollView
+        android:id="@+id/main_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header -->
+            <RelativeLayout
+                android:id="@+id/header_foco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp">
+
+                <!-- Botão Voltar -->
+                <ImageView
+                    android:id="@+id/icon_voltar"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:layout_alignParentStart="true"
+                    android:clickable="true"
+                    android:contentDescription="Voltar"
+                    android:focusable="true"
+                    android:src="@drawable/icon_voltar"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <!-- Avatar -->
+                <ImageView
+                    android:id="@+id/avatar_foco"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:contentDescription="Avatar" />
+            </RelativeLayout>
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/foco_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Foco"
+                android:textSize="32sp"
+                android:textColor="@android:color/black"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_marginBottom="48dp"
+                android:layout_gravity="center_horizontal"/>
+
+            <!-- Timer -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/timer_container"
+                android:layout_width="250dp"
+                android:layout_height="250dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="48dp">
+
+                <ProgressBar
+                    android:id="@+id/timer_progress_ring"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:progressDrawable="@drawable/circular_progress_bar"
+                    android:max="100"
+                    android:progress="80"
+                    android:rotation="-90"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+                <TextView
+                    android:id="@+id/timer_display"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="25:00"
+                    android:textSize="48sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Controles -->
+            <LinearLayout
+                android:id="@+id/foco_controls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:id="@+id/session_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:layout_gravity="center_horizontal"
+                    android:fontFamily="@font/poppins_regular"
+                    android:layout_marginTop="16dp" />
+
+                <!-- Iniciar -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/start_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:text="Iniciar"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:background="@drawable/rounded_button_blue"
+                    android:textColor="@android:color/white"
+                    android:layout_marginHorizontal="24dp"/>
+
+                <!-- Reiniciar -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/reset_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:text="Reiniciar"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:background="@drawable/rounded_button_red"
+                    android:textColor="@android:color/white"
+                    android:drawablePadding="4dp"/>
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_navigation_menu_foco"
+        app:elevation="0dp"
+        app:itemRippleColor="@android:color/transparent"
+        app:itemActiveIndicatorStyle="@style/BottomNavActiveIndicator" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

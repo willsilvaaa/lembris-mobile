@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="bottom_nav_indicator_width">24dp</dimen>
+    <dimen name="bottom_nav_indicator_height">4dp</dimen>
+    <dimen name="bottom_nav_indicator_margin_horizontal">8dp</dimen>
+</resources>
